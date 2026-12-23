@@ -1,7 +1,7 @@
 services:
   fresh_doctrine_enum_bundle_php:
     container_name: "fresh_doctrine_enum_bundle_php"
-    image: fresh-doctrine-enum-bundle-php:1.0
+    image: fresh-doctrine-enum-bundle-php:1.1
     stdin_open: true
     tty: true
     build:
